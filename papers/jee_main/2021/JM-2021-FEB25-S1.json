@@ -255,7 +255,11 @@
             "C": "$(x - 4)^2 + (y + 2)^2 = 16$",
             "D": "$(x - 2)^2 + (y - 2)^2 = 12$"
           },
-          "diagram": null,
+          "diagram": {
+            "format": "svg",
+            "caption": "Reflection of point P(3, 5) across mirror line x − y + 1 = 0",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 375 220\" width=\"375\" height=\"220\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#1F2937\"/></marker><marker id=\"arr-b\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#1565C0\"/></marker><marker id=\"arr-r\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#A5142D\"/></marker><marker id=\"arr-t\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#0F766E\"/></marker><marker id=\"arr-m\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#4B5563\"/></marker><marker id=\"arr-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#1F2937\"/></marker><marker id=\"arr-b-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#1565C0\"/></marker><marker id=\"arr-r-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#A5142D\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"375\" height=\"220\" fill=\"#FAF7F2\"/><line x1=\"40.0\" y1=\"192.0\" x2=\"340.0\" y2=\"192.0\" stroke=\"#1F2937\" stroke-width=\"1.5\" marker-end=\"url(#arr)\"/><line x1=\"68.0\" y1=\"206.0\" x2=\"68.0\" y2=\"22.0\" stroke=\"#1F2937\" stroke-width=\"1.5\" marker-end=\"url(#arr)\"/><text x=\"348.0\" y=\"196.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1F2937\" text-anchor=\"start\" font-weight=\"bold\">x</text><text x=\"68.0\" y=\"14.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1F2937\" text-anchor=\"middle\" font-weight=\"bold\">y</text><text x=\"58.0\" y=\"205.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#4B5563\" text-anchor=\"end\">O</text><line x1=\"50.0\" y1=\"179.0\" x2=\"291.2\" y2=\"4.8\" stroke=\"#1565C0\" stroke-width=\"2.0\"/><line x1=\"176.0\" y1=\"62.0\" x2=\"212.0\" y2=\"88.0\" stroke=\"#A5142D\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/><circle cx=\"176.0\" cy=\"62.0\" r=\"4.0\" fill=\"#1565C0\"/><circle cx=\"194.0\" cy=\"75.0\" r=\"3.0\" fill=\"#1F2937\"/><circle cx=\"212.0\" cy=\"88.0\" r=\"4.0\" fill=\"#A5142D\"/><text x=\"166.0\" y=\"56.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1565C0\" text-anchor=\"end\" font-weight=\"bold\">P(3, 5)</text><text x=\"222.0\" y=\"96.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#A5142D\" text-anchor=\"start\" font-weight=\"bold\">P&apos;(x, y) = ?</text><text x=\"275.0\" y=\"42.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1565C0\" text-anchor=\"start\" font-weight=\"bold\">x − y + 1 = 0</text></svg>"
+          },
           "solution": {
             "given_data": null,
             "formula": null,
@@ -273,7 +277,8 @@
             ],
             "value": "$(x - 2)^2 + (y - 4)^2 = 4$",
             "numeric_range": null
-          }
+          },
+          "diagram_missing": false
         },
         {
           "q_no": 67,
@@ -296,7 +301,11 @@
             "C": "$(5, 4)$",
             "D": "$(-6, 0)$"
           },
-          "diagram": null,
+          "diagram": {
+            "format": "svg",
+            "caption": "Tangent to parabola y² = 6x perpendicular to reference line 2x + y = 1",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 232\" width=\"380\" height=\"232\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#1F2937\"/></marker><marker id=\"arr-b\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#1565C0\"/></marker><marker id=\"arr-r\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#A5142D\"/></marker><marker id=\"arr-t\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#0F766E\"/></marker><marker id=\"arr-m\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#4B5563\"/></marker><marker id=\"arr-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#1F2937\"/></marker><marker id=\"arr-b-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#1565C0\"/></marker><marker id=\"arr-r-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#A5142D\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"380\" height=\"232\" fill=\"#FAF7F2\"/><line x1=\"35.0\" y1=\"130.0\" x2=\"345.0\" y2=\"130.0\" stroke=\"#1F2937\" stroke-width=\"1.5\" marker-end=\"url(#arr)\"/><line x1=\"155.0\" y1=\"218.0\" x2=\"155.0\" y2=\"20.0\" stroke=\"#1F2937\" stroke-width=\"1.5\" marker-end=\"url(#arr)\"/><text x=\"353.0\" y=\"134.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1F2937\" text-anchor=\"start\" font-weight=\"bold\">x</text><text x=\"155.0\" y=\"12.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1F2937\" text-anchor=\"middle\" font-weight=\"bold\">y</text><text x=\"145.0\" y=\"143.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#4B5563\" text-anchor=\"end\">O</text><polyline points=\"245.8,229.0 237.7,224.5 230.0,220.0 222.7,215.5 215.8,211.0 209.2,206.5 203.0,202.0 197.2,197.5 191.8,193.0 186.7,188.5 182.0,184.0 177.7,179.5 173.8,175.0 170.2,170.5 167.0,166.0 164.2,161.5 161.8,157.0 159.7,152.5 158.0,148.0 156.7,143.5 155.8,139.0 155.2,134.5 155.0,130.0 155.2,125.5 155.8,121.0 156.7,116.5 158.0,112.0 159.7,107.5 161.8,103.0 164.2,98.5 167.0,94.0 170.2,89.5 173.8,85.0 177.7,80.5 182.0,76.0 186.7,71.5 191.8,67.0 197.2,62.5 203.0,58.0 209.2,53.5 215.8,49.0 222.7,44.5 230.0,40.0 237.7,35.5 245.8,31.0\" fill=\"none\" stroke=\"#1565C0\" stroke-width=\"2.1\"/><line x1=\"119.0\" y1=\"40.0\" x2=\"205.4\" y2=\"212.8\" stroke=\"#A5142D\" stroke-width=\"1.6\" stroke-dasharray=\"5,3\"/><line x1=\"38.0\" y1=\"134.5\" x2=\"245.0\" y2=\"31.0\" stroke=\"#0F766E\" stroke-width=\"2.0\"/><text x=\"292.0\" y=\"66.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1565C0\" text-anchor=\"start\" font-weight=\"bold\">y² = 6x</text><text x=\"222.0\" y=\"198.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#A5142D\" text-anchor=\"start\" font-weight=\"bold\">2x + y = 1</text><text x=\"78.0\" y=\"86.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0F766E\" text-anchor=\"middle\" font-weight=\"bold\">Tangent ⊥ line</text></svg>"
+          },
           "solution": {
             "given_data": null,
             "formula": null,
@@ -314,7 +323,8 @@
             ],
             "value": "$(5, 4)$",
             "numeric_range": null
-          }
+          },
+          "diagram_missing": false
         },
         {
           "q_no": 68,
@@ -542,7 +552,11 @@
             "C": "$(5, 8)$",
             "D": "$(5, -8)$"
           },
-          "diagram": null,
+          "diagram": {
+            "format": "svg",
+            "caption": "Rolle's theorem on [1, 2] with horizontal tangent at c = 4/3",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 385 222\" width=\"385\" height=\"222\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#1F2937\"/></marker><marker id=\"arr-b\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#1565C0\"/></marker><marker id=\"arr-r\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#A5142D\"/></marker><marker id=\"arr-t\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#0F766E\"/></marker><marker id=\"arr-m\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#4B5563\"/></marker><marker id=\"arr-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#1F2937\"/></marker><marker id=\"arr-b-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#1565C0\"/></marker><marker id=\"arr-r-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#A5142D\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"385\" height=\"222\" fill=\"#FAF7F2\"/><line x1=\"40.0\" y1=\"155.0\" x2=\"345.0\" y2=\"155.0\" stroke=\"#1F2937\" stroke-width=\"1.5\" marker-end=\"url(#arr)\"/><line x1=\"65.0\" y1=\"208.0\" x2=\"65.0\" y2=\"24.0\" stroke=\"#1F2937\" stroke-width=\"1.5\" marker-end=\"url(#arr)\"/><text x=\"353.0\" y=\"159.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1F2937\" text-anchor=\"start\" font-weight=\"bold\">x</text><text x=\"65.0\" y=\"16.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1F2937\" text-anchor=\"middle\" font-weight=\"bold\">y</text><text x=\"55.0\" y=\"168.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#4B5563\" text-anchor=\"end\">O</text><polyline points=\"177.5,195.2 182.5,177.4 187.5,161.9 192.5,148.6 197.5,137.4 202.5,128.1 207.5,120.6 212.5,114.8 217.5,110.5 222.5,107.7 227.5,106.1 232.5,105.8 237.5,106.4 242.5,108.0 247.5,110.4 252.5,113.4 257.5,117.0 262.5,121.0 267.5,125.2 272.5,129.6 277.5,134.1 282.5,138.4 287.5,142.4 292.5,146.2 297.5,149.4 302.5,152.0 307.5,153.9 312.5,154.9 317.5,154.9 322.5,153.7 327.5,151.3 332.5,147.6 337.5,142.3 342.5,135.4\" fill=\"none\" stroke=\"#1565C0\" stroke-width=\"2.2\"/><line x1=\"189.7\" y1=\"105.7\" x2=\"273.7\" y2=\"105.7\" stroke=\"#A5142D\" stroke-width=\"1.8\"/><line x1=\"231.7\" y1=\"155.0\" x2=\"231.7\" y2=\"105.7\" stroke=\"#6B7280\" stroke-width=\"1.2\" stroke-dasharray=\"3,3\"/><circle cx=\"190.0\" cy=\"155.0\" r=\"3.8\" fill=\"#0F766E\"/><circle cx=\"315.0\" cy=\"155.0\" r=\"3.8\" fill=\"#0F766E\"/><circle cx=\"231.7\" cy=\"105.7\" r=\"4.0\" fill=\"#A5142D\"/><text x=\"190.0\" y=\"171.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0F766E\" text-anchor=\"middle\" font-weight=\"bold\">1</text><text x=\"315.0\" y=\"171.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0F766E\" text-anchor=\"middle\" font-weight=\"bold\">2</text><text x=\"231.7\" y=\"171.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#A5142D\" text-anchor=\"middle\" font-weight=\"bold\">c = 4/3</text><text x=\"231.7\" y=\"93.7\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#A5142D\" text-anchor=\"middle\" font-weight=\"bold\">f&apos;(4/3) = 0</text><text x=\"275.0\" y=\"44.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0F766E\" text-anchor=\"middle\" font-weight=\"bold\">f(1) = f(2)</text><text x=\"275.0\" y=\"62.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1565C0\" text-anchor=\"middle\">f(x) = x³ − ax² + bx − 4</text></svg>"
+          },
           "solution": {
             "given_data": null,
             "formula": null,
@@ -560,7 +574,8 @@
             ],
             "value": "$(5, 8)$",
             "numeric_range": null
-          }
+          },
+          "diagram_missing": false
         },
         {
           "q_no": 74,
@@ -945,7 +960,11 @@
           "passage_text": null,
           "statement": "Find the eccentricity of the conic formed by the locus of the intersection of the lines $\\sqrt{3}kx + ky - 4\\sqrt{3} = 0$ and $\\sqrt{3}x - y - 4\\sqrt{3}k = 0$.",
           "options": null,
-          "diagram": null,
+          "diagram": {
+            "format": "svg",
+            "caption": "Locus of intersection P(x, y) of parameter-k lines forming a conic",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 225\" width=\"380\" height=\"225\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#1F2937\"/></marker><marker id=\"arr-b\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#1565C0\"/></marker><marker id=\"arr-r\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#A5142D\"/></marker><marker id=\"arr-t\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#0F766E\"/></marker><marker id=\"arr-m\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#4B5563\"/></marker><marker id=\"arr-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#1F2937\"/></marker><marker id=\"arr-b-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#1565C0\"/></marker><marker id=\"arr-r-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#A5142D\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"380\" height=\"225\" fill=\"#FAF7F2\"/><line x1=\"30.0\" y1=\"118.0\" x2=\"345.0\" y2=\"118.0\" stroke=\"#1F2937\" stroke-width=\"1.5\" marker-end=\"url(#arr)\"/><line x1=\"185.0\" y1=\"212.0\" x2=\"185.0\" y2=\"22.0\" stroke=\"#1F2937\" stroke-width=\"1.5\" marker-end=\"url(#arr)\"/><text x=\"353.0\" y=\"122.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1F2937\" text-anchor=\"start\" font-weight=\"bold\">x</text><text x=\"185.0\" y=\"14.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1F2937\" text-anchor=\"middle\" font-weight=\"bold\">y</text><text x=\"175.0\" y=\"131.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#4B5563\" text-anchor=\"end\">O</text><polyline points=\"253.9,209.9 250.9,202.9 248.1,196.2 245.5,189.8 243.1,183.7 240.9,177.7 238.9,172.0 237.2,166.5 235.6,161.2 234.2,156.0 232.9,151.0 231.9,146.0 231.0,141.2 230.3,136.5 229.7,131.8 229.3,127.2 229.1,122.6 229.0,118.0 229.1,113.4 229.3,108.8 229.7,104.2 230.3,99.5 231.0,94.8 231.9,90.0 232.9,85.0 234.2,80.0 235.6,74.8 237.2,69.5 238.9,64.0 240.9,58.3 243.1,52.3 245.5,46.2 248.1,39.8 250.9,33.1 253.9,26.1\" fill=\"none\" stroke=\"#1565C0\" stroke-width=\"2.0\"/><polyline points=\"116.1,209.9 119.1,202.9 121.9,196.2 124.5,189.8 126.9,183.7 129.1,177.7 131.1,172.0 132.8,166.5 134.4,161.2 135.8,156.0 137.1,151.0 138.1,146.0 139.0,141.2 139.7,136.5 140.3,131.8 140.7,127.2 140.9,122.6 141.0,118.0 140.9,113.4 140.7,108.8 140.3,104.2 139.7,99.5 139.0,94.8 138.1,90.0 137.1,85.0 135.8,80.0 134.4,74.8 132.8,69.5 131.1,64.0 129.1,58.3 126.9,52.3 124.5,46.2 121.9,39.8 119.1,33.1 116.1,26.1\" fill=\"none\" stroke=\"#1565C0\" stroke-width=\"2.0\"/><line x1=\"190.5\" y1=\"1.4\" x2=\"267.5\" y2=\"133.4\" stroke=\"#A5142D\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><line x1=\"196.0\" y1=\"144.4\" x2=\"267.5\" y2=\"21.2\" stroke=\"#0F766E\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><circle cx=\"234.9\" cy=\"77.4\" r=\"4.0\" fill=\"#B45309\"/><text x=\"244.9\" y=\"71.4\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#B45309\" text-anchor=\"start\" font-weight=\"bold\">P(x, y)</text><text x=\"295.0\" y=\"38.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#A5142D\" text-anchor=\"start\" font-weight=\"bold\">L₁(k)</text><text x=\"295.0\" y=\"54.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0F766E\" text-anchor=\"start\" font-weight=\"bold\">L₂(k)</text><text x=\"82.0\" y=\"46.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1565C0\" text-anchor=\"middle\" font-weight=\"bold\">Locus conic (e = ?)</text></svg>"
+          },
           "solution": {
             "given_data": null,
             "formula": null,
@@ -964,7 +983,8 @@
               2.0,
               2.0
             ]
-          }
+          },
+          "diagram_missing": false
         },
         {
           "q_no": 84,
@@ -1612,7 +1632,11 @@
             "C": "$\\pi^2\\text{ m s}^{-2}$",
             "D": "$9.8\\text{ m s}^{-2}$"
           },
-          "diagram": null,
+          "diagram": {
+            "format": "svg",
+            "caption": "Simple pendulum of length L = 2 m oscillating with period T = 2 s",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 195\" width=\"360\" height=\"195\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#1F2937\"/></marker><marker id=\"arr-b\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#1565C0\"/></marker><marker id=\"arr-r\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#A5142D\"/></marker><marker id=\"arr-t\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#0F766E\"/></marker><marker id=\"arr-m\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#4B5563\"/></marker><marker id=\"arr-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#1F2937\"/></marker><marker id=\"arr-b-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#1565C0\"/></marker><marker id=\"arr-r-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#A5142D\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"360\" height=\"195\" fill=\"#FAF7F2\"/><line x1=\"80.0\" y1=\"34.0\" x2=\"210.0\" y2=\"34.0\" stroke=\"#1F2937\" stroke-width=\"2.0\"/><line x1=\"84.0\" y1=\"34.0\" x2=\"78.0\" y2=\"26.0\" stroke=\"#4B5563\" stroke-width=\"1.1\"/><line x1=\"94.0\" y1=\"34.0\" x2=\"88.0\" y2=\"26.0\" stroke=\"#4B5563\" stroke-width=\"1.1\"/><line x1=\"104.0\" y1=\"34.0\" x2=\"98.0\" y2=\"26.0\" stroke=\"#4B5563\" stroke-width=\"1.1\"/><line x1=\"114.0\" y1=\"34.0\" x2=\"108.0\" y2=\"26.0\" stroke=\"#4B5563\" stroke-width=\"1.1\"/><line x1=\"124.0\" y1=\"34.0\" x2=\"118.0\" y2=\"26.0\" stroke=\"#4B5563\" stroke-width=\"1.1\"/><line x1=\"134.0\" y1=\"34.0\" x2=\"128.0\" y2=\"26.0\" stroke=\"#4B5563\" stroke-width=\"1.1\"/><line x1=\"144.0\" y1=\"34.0\" x2=\"138.0\" y2=\"26.0\" stroke=\"#4B5563\" stroke-width=\"1.1\"/><line x1=\"154.0\" y1=\"34.0\" x2=\"148.0\" y2=\"26.0\" stroke=\"#4B5563\" stroke-width=\"1.1\"/><line x1=\"164.0\" y1=\"34.0\" x2=\"158.0\" y2=\"26.0\" stroke=\"#4B5563\" stroke-width=\"1.1\"/><line x1=\"174.0\" y1=\"34.0\" x2=\"168.0\" y2=\"26.0\" stroke=\"#4B5563\" stroke-width=\"1.1\"/><line x1=\"184.0\" y1=\"34.0\" x2=\"178.0\" y2=\"26.0\" stroke=\"#4B5563\" stroke-width=\"1.1\"/><line x1=\"194.0\" y1=\"34.0\" x2=\"188.0\" y2=\"26.0\" stroke=\"#4B5563\" stroke-width=\"1.1\"/><line x1=\"204.0\" y1=\"34.0\" x2=\"198.0\" y2=\"26.0\" stroke=\"#4B5563\" stroke-width=\"1.1\"/><line x1=\"145.0\" y1=\"34.0\" x2=\"145.0\" y2=\"162.0\" stroke=\"#6B7280\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"145.0\" y1=\"34.0\" x2=\"197.1\" y2=\"150.9\" stroke=\"#1F2937\" stroke-width=\"2.0\"/><circle cx=\"145.0\" cy=\"34.0\" r=\"3.2\" fill=\"#1F2937\"/><circle cx=\"197.1\" cy=\"150.9\" r=\"10\" fill=\"#CCFBF1\" stroke=\"#0F766E\" stroke-width=\"2.0\"/><path d=\"M99.0,153.0 A128,128 0 0,0 197.1,150.9\" fill=\"none\" stroke=\"#1565C0\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><text x=\"179.0\" y=\"100.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1F2937\" text-anchor=\"start\" font-weight=\"bold\">L = 2 m</text><text x=\"278.0\" y=\"86.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#4B5563\" text-anchor=\"middle\">Time period:</text><text x=\"278.0\" y=\"106.0\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1565C0\" text-anchor=\"middle\" font-weight=\"bold\">T = 2 s</text><text x=\"278.0\" y=\"134.0\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#A5142D\" text-anchor=\"middle\" font-weight=\"bold\">g = ?</text></svg>"
+          },
           "solution": {
             "given_data": [
               "$L = 2\\text{ m}$, $T = 2\\text{ s}$."
@@ -1629,7 +1653,8 @@
             ],
             "value": "$2\\pi^2\\text{ m s}^{-2}$",
             "numeric_range": null
-          }
+          },
+          "diagram_missing": false
         },
         {
           "q_no": 10,
@@ -2078,7 +2103,11 @@
             "C": "$0.90\\text{ mm}$",
             "D": "$1.80\\text{ mm}$"
           },
-          "diagram": null,
+          "diagram": {
+            "format": "svg",
+            "caption": "Screw gauge zero error (+8 divisions) and wire measurement (MSR = 1 mm, CSR = 72)",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 395 208\" width=\"395\" height=\"208\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#1F2937\"/></marker><marker id=\"arr-b\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#1565C0\"/></marker><marker id=\"arr-r\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#A5142D\"/></marker><marker id=\"arr-t\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#0F766E\"/></marker><marker id=\"arr-m\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#4B5563\"/></marker><marker id=\"arr-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#1F2937\"/></marker><marker id=\"arr-b-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#1565C0\"/></marker><marker id=\"arr-r-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#A5142D\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"395\" height=\"208\" fill=\"#FAF7F2\"/><text x=\"98.0\" y=\"22.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1565C0\" text-anchor=\"middle\" font-weight=\"bold\">Closed Jaws (Zero Error)</text><rect x=\"24\" y=\"55\" width=\"84\" height=\"72\" fill=\"#FFFFFF\" stroke=\"#1F2937\" stroke-width=\"1.5\"/><line x1=\"24.0\" y1=\"91.0\" x2=\"108.0\" y2=\"91.0\" stroke=\"#1F2937\" stroke-width=\"1.8\"/><text x=\"40.0\" y=\"84.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1F2937\" text-anchor=\"middle\">0</text><rect x=\"108\" y=\"42\" width=\"58\" height=\"98\" fill=\"#E0F2FE\" stroke=\"#1565C0\" stroke-width=\"1.6\"/><line x1=\"108.0\" y1=\"70.0\" x2=\"126.0\" y2=\"70.0\" stroke=\"#1F2937\" stroke-width=\"1.3\"/><text x=\"134.0\" y=\"74.0\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1F2937\" text-anchor=\"start\">10</text><line x1=\"108.0\" y1=\"91.0\" x2=\"130.0\" y2=\"91.0\" stroke=\"#A5142D\" stroke-width=\"1.8\"/><text x=\"134.0\" y=\"95.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#A5142D\" text-anchor=\"start\" font-weight=\"bold\">8</text><line x1=\"108.0\" y1=\"118.0\" x2=\"126.0\" y2=\"118.0\" stroke=\"#1F2937\" stroke-width=\"1.3\"/><text x=\"134.0\" y=\"122.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1565C0\" text-anchor=\"start\" font-weight=\"bold\">0</text><text x=\"98.0\" y=\"162.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#A5142D\" text-anchor=\"middle\">0 is 8 div below ref line</text><text x=\"296.0\" y=\"22.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0F766E\" text-anchor=\"middle\" font-weight=\"bold\">With Wire Held</text><rect x=\"214\" y=\"55\" width=\"90\" height=\"72\" fill=\"#FFFFFF\" stroke=\"#1F2937\" stroke-width=\"1.5\"/><line x1=\"214.0\" y1=\"91.0\" x2=\"304.0\" y2=\"91.0\" stroke=\"#1F2937\" stroke-width=\"1.8\"/><line x1=\"234.0\" y1=\"91.0\" x2=\"234.0\" y2=\"78.0\" stroke=\"#1F2937\" stroke-width=\"1.5\"/><text x=\"234.0\" y=\"73.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1F2937\" text-anchor=\"middle\">0</text><line x1=\"268.0\" y1=\"91.0\" x2=\"268.0\" y2=\"78.0\" stroke=\"#1F2937\" stroke-width=\"1.5\"/><text x=\"268.0\" y=\"73.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0F766E\" text-anchor=\"middle\" font-weight=\"bold\">1</text><rect x=\"304\" y=\"42\" width=\"58\" height=\"98\" fill=\"#CCFBF1\" stroke=\"#0F766E\" stroke-width=\"1.6\"/><line x1=\"304.0\" y1=\"68.0\" x2=\"322.0\" y2=\"68.0\" stroke=\"#1F2937\" stroke-width=\"1.3\"/><text x=\"328.0\" y=\"72.0\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1F2937\" text-anchor=\"start\">75</text><line x1=\"304.0\" y1=\"91.0\" x2=\"326.0\" y2=\"91.0\" stroke=\"#A5142D\" stroke-width=\"1.8\"/><text x=\"328.0\" y=\"95.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#A5142D\" text-anchor=\"start\" font-weight=\"bold\">72</text><line x1=\"304.0\" y1=\"116.0\" x2=\"322.0\" y2=\"116.0\" stroke=\"#1F2937\" stroke-width=\"1.3\"/><text x=\"328.0\" y=\"120.0\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1F2937\" text-anchor=\"start\">70</text><text x=\"296.0\" y=\"162.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0F766E\" text-anchor=\"middle\">MSR = 1 mm, CSR = 72</text><text x=\"195.0\" y=\"192.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1F2937\" text-anchor=\"middle\" font-weight=\"bold\">Pitch = 1 mm, 100 circular divisions  ⇒  Wire radius r = ?</text></svg>"
+          },
           "solution": {
             "given_data": [
               "Pitch $= 1\\text{ mm}$, $N = 100$, zero error $= +8$ divisions, $\\text{MSR} = 1\\text{ mm}$, $\\text{CSR} = 72$."
@@ -2097,7 +2126,8 @@
             ],
             "value": "$0.82\\text{ mm}$",
             "numeric_range": null
-          }
+          },
+          "diagram_missing": false
         },
         {
           "q_no": 21,
@@ -2115,7 +2145,11 @@
           "passage_text": null,
           "statement": "A small bob tied to a $1\\text{ m}$ string executes vertical circular motion such that the ratio of maximum to minimum string tension is $5 : 1$. Find the speed of the bob at the highest position (in $\\text{m s}^{-1}$, take $g = 10\\text{ m s}^{-2}$).",
           "options": null,
-          "diagram": null,
+          "diagram": {
+            "format": "svg",
+            "caption": "Vertical circular motion of bob on 1 m string with T_max : T_min = 5 : 1",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 385 235\" width=\"385\" height=\"235\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#1F2937\"/></marker><marker id=\"arr-b\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#1565C0\"/></marker><marker id=\"arr-r\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#A5142D\"/></marker><marker id=\"arr-t\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#0F766E\"/></marker><marker id=\"arr-m\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#4B5563\"/></marker><marker id=\"arr-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#1F2937\"/></marker><marker id=\"arr-b-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#1565C0\"/></marker><marker id=\"arr-r-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#A5142D\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"385\" height=\"235\" fill=\"#FAF7F2\"/><circle cx=\"148\" cy=\"115\" r=\"74\" fill=\"none\" stroke=\"#1F2937\" stroke-width=\"1.8\" stroke-dasharray=\"5,4\"/><circle cx=\"148.0\" cy=\"115.0\" r=\"3.2\" fill=\"#1F2937\"/><text x=\"136.0\" y=\"119.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1F2937\" text-anchor=\"end\" font-weight=\"bold\">O</text><line x1=\"148.0\" y1=\"115.0\" x2=\"148.0\" y2=\"41.0\" stroke=\"#1F2937\" stroke-width=\"1.6\"/><circle cx=\"148.0\" cy=\"41.0\" r=\"8\" fill=\"#E0F2FE\" stroke=\"#1565C0\" stroke-width=\"1.8\"/><line x1=\"148.0\" y1=\"41.0\" x2=\"192.0\" y2=\"41.0\" stroke=\"#1565C0\" stroke-width=\"1.8\" marker-end=\"url(#arr-b)\"/><text x=\"200.0\" y=\"45.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1565C0\" text-anchor=\"start\" font-weight=\"bold\">v_t = ?</text><line x1=\"143.0\" y1=\"49.0\" x2=\"143.0\" y2=\"79.0\" stroke=\"#A5142D\" stroke-width=\"1.6\" marker-end=\"url(#arr-r)\"/><text x=\"134.0\" y=\"71.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#A5142D\" text-anchor=\"end\" font-weight=\"bold\">T_min</text><line x1=\"153.0\" y1=\"49.0\" x2=\"153.0\" y2=\"73.0\" stroke=\"#0F766E\" stroke-width=\"1.5\" marker-end=\"url(#arr-t)\"/><text x=\"162.0\" y=\"69.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0F766E\" text-anchor=\"start\">mg</text><line x1=\"148.0\" y1=\"115.0\" x2=\"148.0\" y2=\"189.0\" stroke=\"#1F2937\" stroke-width=\"1.6\"/><circle cx=\"148.0\" cy=\"189.0\" r=\"8\" fill=\"#FEE2E2\" stroke=\"#A5142D\" stroke-width=\"1.8\"/><line x1=\"148.0\" y1=\"181.0\" x2=\"148.0\" y2=\"147.0\" stroke=\"#A5142D\" stroke-width=\"1.8\" marker-end=\"url(#arr-r)\"/><text x=\"138.0\" y=\"163.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#A5142D\" text-anchor=\"end\" font-weight=\"bold\">T_max</text><line x1=\"148.0\" y1=\"197.0\" x2=\"148.0\" y2=\"221.0\" stroke=\"#0F766E\" stroke-width=\"1.5\" marker-end=\"url(#arr-t)\"/><text x=\"160.0\" y=\"215.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0F766E\" text-anchor=\"start\">mg</text><text x=\"305.0\" y=\"86.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1F2937\" text-anchor=\"middle\" font-weight=\"bold\">L = 1 m</text><text x=\"305.0\" y=\"108.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#A5142D\" text-anchor=\"middle\" font-weight=\"bold\">T_max : T_min = 5 : 1</text><text x=\"305.0\" y=\"130.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#4B5563\" text-anchor=\"middle\">g = 10 m/s²</text></svg>"
+          },
           "solution": {
             "given_data": [
               "$L = 1\\text{ m}$, $T_{\\max}/T_{\\min} = 5$, $g = 10\\text{ m s}^{-2}$."
@@ -2135,7 +2169,8 @@
               5.0,
               5.0
             ]
-          }
+          },
+          "diagram_missing": false
         },
         {
           "q_no": 22,
@@ -2456,7 +2491,11 @@
           "passage_text": null,
           "statement": "A convex lens forms images of the same size when an object is placed at $20\\text{ cm}$ or at $10\\text{ cm}$ from the lens. Find the focal length of the convex lens (in $\\text{cm}$).",
           "options": null,
-          "diagram": null,
+          "diagram": {
+            "format": "svg",
+            "caption": "Convex lens producing equal-size real (u = 20 cm) and virtual (u = 10 cm) images",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 225\" width=\"390\" height=\"225\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#1F2937\"/></marker><marker id=\"arr-b\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#1565C0\"/></marker><marker id=\"arr-r\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#A5142D\"/></marker><marker id=\"arr-t\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#0F766E\"/></marker><marker id=\"arr-m\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#4B5563\"/></marker><marker id=\"arr-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#1F2937\"/></marker><marker id=\"arr-b-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#1565C0\"/></marker><marker id=\"arr-r-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#A5142D\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"390\" height=\"225\" fill=\"#FAF7F2\"/><line x1=\"24.0\" y1=\"118.0\" x2=\"368.0\" y2=\"118.0\" stroke=\"#6B7280\" stroke-width=\"1.3\" stroke-dasharray=\"5,4\"/><path d=\"M205,42 Q221,118 205,194 Q189,118 205,42 Z\" fill=\"#E0F2FE\" fill-opacity=\"0.55\" stroke=\"#1565C0\" stroke-width=\"1.8\"/><line x1=\"85.0\" y1=\"118.0\" x2=\"85.0\" y2=\"82.0\" stroke=\"#1565C0\" stroke-width=\"2.0\" marker-end=\"url(#arr-b)\"/><text x=\"85.0\" y=\"74.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1565C0\" text-anchor=\"middle\" font-weight=\"bold\">O₁ (20 cm)</text><line x1=\"325.0\" y1=\"118.0\" x2=\"325.0\" y2=\"162.0\" stroke=\"#1565C0\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\" marker-end=\"url(#arr-b)\"/><text x=\"325.0\" y=\"176.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1565C0\" text-anchor=\"middle\">I₁ (real)</text><line x1=\"145.0\" y1=\"118.0\" x2=\"145.0\" y2=\"82.0\" stroke=\"#A5142D\" stroke-width=\"2.0\" marker-end=\"url(#arr-r)\"/><text x=\"145.0\" y=\"74.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#A5142D\" text-anchor=\"middle\" font-weight=\"bold\">O₂ (10 cm)</text><line x1=\"42.0\" y1=\"118.0\" x2=\"42.0\" y2=\"74.0\" stroke=\"#A5142D\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\" marker-end=\"url(#arr-r)\"/><text x=\"42.0\" y=\"66.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#A5142D\" text-anchor=\"middle\">I₂ (virtual)</text><circle cx=\"115.0\" cy=\"118.0\" r=\"3.2\" fill=\"#0F766E\"/><text x=\"115.0\" y=\"134.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0F766E\" text-anchor=\"middle\" font-weight=\"bold\">F</text><text x=\"195.0\" y=\"212.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1F2937\" text-anchor=\"middle\" font-weight=\"bold\">Same image size: |m₁| = |m₂|  ⇒  f = ?</text></svg>"
+          },
           "solution": {
             "given_data": [
               "$|m_1| = |m_2|$ for $u_1 = -20\\text{ cm}$ (real image) and $u_2 = -10\\text{ cm}$ (virtual image)."
@@ -2475,7 +2514,8 @@
               15.0,
               15.0
             ]
-          }
+          },
+          "diagram_missing": false
         }
       ]
     },
@@ -2989,7 +3029,11 @@
             "C": "$1$",
             "D": "$\\infty$"
           },
-          "diagram": null,
+          "diagram": {
+            "format": "svg",
+            "caption": "Freundlich adsorption isotherm showing low, moderate, and high pressure regimes",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 385 218\" width=\"385\" height=\"218\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#1F2937\"/></marker><marker id=\"arr-b\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#1565C0\"/></marker><marker id=\"arr-r\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#A5142D\"/></marker><marker id=\"arr-t\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#0F766E\"/></marker><marker id=\"arr-m\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#4B5563\"/></marker><marker id=\"arr-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#1F2937\"/></marker><marker id=\"arr-b-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#1565C0\"/></marker><marker id=\"arr-r-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#A5142D\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"385\" height=\"218\" fill=\"#FAF7F2\"/><rect x=\"128\" y=\"34\" width=\"108\" height=\"151\" fill=\"#E0F2FE\" fill-opacity=\"0.45\" stroke=\"none\"/><line x1=\"45.0\" y1=\"185.0\" x2=\"360.0\" y2=\"185.0\" stroke=\"#1F2937\" stroke-width=\"1.5\" marker-end=\"url(#arr)\"/><line x1=\"62.0\" y1=\"200.0\" x2=\"62.0\" y2=\"26.0\" stroke=\"#1F2937\" stroke-width=\"1.5\" marker-end=\"url(#arr)\"/><text x=\"368.0\" y=\"189.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1F2937\" text-anchor=\"start\" font-weight=\"bold\">P</text><text x=\"62.0\" y=\"18.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1F2937\" text-anchor=\"middle\" font-weight=\"bold\">x / m</text><text x=\"52.0\" y=\"198.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#4B5563\" text-anchor=\"end\">O</text><polyline points=\"62.0,185.0 70.1,169.7 78.3,156.2 86.4,144.2 94.6,133.5 102.7,124.1 110.9,115.7 119.0,108.3 127.1,101.7 135.3,95.8 143.4,90.7 151.6,86.1 159.7,82.0 167.9,78.4 176.0,75.2 184.1,72.3 192.3,69.8 200.4,67.6 208.6,65.6 216.7,63.8 224.9,62.2 233.0,60.9 241.1,59.6 249.3,58.5 257.4,57.6 265.6,56.7 273.7,56.0 281.9,55.3 290.0,54.7 298.1,54.2 306.3,53.7 314.4,53.3 322.6,52.9 330.7,52.6 338.9,52.3 347.0,52.0\" fill=\"none\" stroke=\"#1565C0\" stroke-width=\"2.3\"/><line x1=\"128.0\" y1=\"34.0\" x2=\"128.0\" y2=\"185.0\" stroke=\"#6B7280\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"236.0\" y1=\"34.0\" x2=\"236.0\" y2=\"185.0\" stroke=\"#6B7280\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><text x=\"95.0\" y=\"202.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#4B5563\" text-anchor=\"middle\">Low P</text><text x=\"182.0\" y=\"202.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1565C0\" text-anchor=\"middle\" font-weight=\"bold\">Moderate P</text><text x=\"292.0\" y=\"202.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#4B5563\" text-anchor=\"middle\">High P</text><text x=\"182.0\" y=\"68.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#A5142D\" text-anchor=\"middle\" font-weight=\"bold\">x/m ∝ P^x</text><text x=\"292.0\" y=\"46.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0F766E\" text-anchor=\"middle\">Saturation</text></svg>"
+          },
           "solution": {
             "given_data": [
               "Freundlich isotherm at moderate pressure."
@@ -3006,7 +3050,8 @@
             ],
             "value": "$\\frac{1}{n}$",
             "numeric_range": null
-          }
+          },
+          "diagram_missing": false
         },
         {
           "q_no": 43,
@@ -3029,7 +3074,11 @@
             "C": "$\\Delta H$ vs $T$",
             "D": "$\\Delta G$ vs $T$"
           },
-          "diagram": null,
+          "diagram": {
+            "format": "svg",
+            "caption": "Schematic Ellingham diagram for metal oxide reduction in metallurgy",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 385 222\" width=\"385\" height=\"222\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#1F2937\"/></marker><marker id=\"arr-b\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#1565C0\"/></marker><marker id=\"arr-r\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#A5142D\"/></marker><marker id=\"arr-t\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#0F766E\"/></marker><marker id=\"arr-m\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#4B5563\"/></marker><marker id=\"arr-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#1F2937\"/></marker><marker id=\"arr-b-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#1565C0\"/></marker><marker id=\"arr-r-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#A5142D\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"385\" height=\"222\" fill=\"#FAF7F2\"/><line x1=\"48.0\" y1=\"185.0\" x2=\"355.0\" y2=\"185.0\" stroke=\"#1F2937\" stroke-width=\"1.5\" marker-end=\"url(#arr)\"/><line x1=\"68.0\" y1=\"200.0\" x2=\"68.0\" y2=\"26.0\" stroke=\"#1F2937\" stroke-width=\"1.5\" marker-end=\"url(#arr)\"/><text x=\"363.0\" y=\"189.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1F2937\" text-anchor=\"start\" font-weight=\"bold\">X-axis (?)</text><text x=\"68.0\" y=\"18.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1F2937\" text-anchor=\"middle\" font-weight=\"bold\">Y-axis (?)</text><text x=\"58.0\" y=\"198.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#4B5563\" text-anchor=\"end\">O</text><polyline points=\"82.0,165.0 210.0,130.0 320.0,74.0\" fill=\"none\" stroke=\"#1565C0\" stroke-width=\"2.0\"/><polyline points=\"82.0,120.0 240.0,82.0 325.0,44.0\" fill=\"none\" stroke=\"#0F766E\" stroke-width=\"2.0\"/><line x1=\"82.0\" y1=\"76.0\" x2=\"325.0\" y2=\"148.0\" stroke=\"#A5142D\" stroke-width=\"2.0\" stroke-dasharray=\"5,3\"/><circle cx=\"210.0\" cy=\"130.0\" r=\"3.2\" fill=\"#1565C0\"/><text x=\"214.0\" y=\"144.0\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#4B5563\" text-anchor=\"start\">Phase change</text><text x=\"282.0\" y=\"66.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1565C0\" text-anchor=\"end\">2M₁ + O₂ → 2M₁O</text><text x=\"266.0\" y=\"48.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0F766E\" text-anchor=\"end\">2M₂ + O₂ → 2M₂O</text><text x=\"292.0\" y=\"162.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#A5142D\" text-anchor=\"middle\">2C + O₂ → 2CO</text><text x=\"195.0\" y=\"208.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1F2937\" text-anchor=\"middle\" font-weight=\"bold\">Ellingham Diagram (Metallurgy)</text></svg>"
+          },
           "solution": {
             "given_data": [
               "Ellingham diagram in metallurgy."
@@ -3046,7 +3095,8 @@
             ],
             "value": "$\\Delta G$ vs $T$",
             "numeric_range": null
-          }
+          },
+          "diagram_missing": false
         },
         {
           "q_no": 44,

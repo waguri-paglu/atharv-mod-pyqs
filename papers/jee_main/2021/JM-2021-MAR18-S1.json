@@ -869,7 +869,11 @@
           "passage_text": null,
           "statement": "Let $z_1, z_2$ be the roots of the equation $z^2 + az + 12 = 0$ and $z_1, z_2$ form an equilateral triangle with origin. Then, the value of $|a|$ is \\rule{1.2cm}{0.4pt}.",
           "options": null,
-          "diagram": null,
+          "diagram": {
+            "format": "svg",
+            "caption": "Equilateral triangle formed by origin O and roots z₁, z₂ of z² + az + 12 = 0 in the Argand plane",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 230\" width=\"390\" height=\"230\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#1F2937\"/></marker><marker id=\"arr-b\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#1565C0\"/></marker><marker id=\"arr-r\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#A5142D\"/></marker><marker id=\"arr-t\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#0F766E\"/></marker><marker id=\"arr-m\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#4B5563\"/></marker><marker id=\"arr-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#1F2937\"/></marker><marker id=\"arr-b-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#1565C0\"/></marker><marker id=\"arr-r-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#A5142D\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"390\" height=\"230\" fill=\"#FAF7F2\"/><line x1=\"30.0\" y1=\"176.0\" x2=\"348.0\" y2=\"176.0\" stroke=\"#1F2937\" stroke-width=\"1.5\" marker-end=\"url(#arr)\"/><line x1=\"118.0\" y1=\"212.0\" x2=\"118.0\" y2=\"22.0\" stroke=\"#1F2937\" stroke-width=\"1.5\" marker-end=\"url(#arr)\"/><text x=\"356.0\" y=\"180.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1F2937\" text-anchor=\"start\" font-weight=\"bold\">Re(z)</text><text x=\"118.0\" y=\"14.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1F2937\" text-anchor=\"middle\" font-weight=\"bold\">Im(z)</text><text x=\"108.0\" y=\"189.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#4B5563\" text-anchor=\"end\">O</text><polygon points=\"118.0,176.0 237.2,141.8 148.0,55.7\" fill=\"#E0F2FE\" stroke=\"#1565C0\" stroke-width=\"2.0\"/><path d=\"M146.8,167.7 A30,30 0 0,0 125.3,146.9\" fill=\"none\" stroke=\"#A5142D\" stroke-width=\"1.5\"/><text x=\"150.0\" y=\"152.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#A5142D\" text-anchor=\"start\" font-weight=\"bold\">60°</text><circle cx=\"237.2\" cy=\"141.8\" r=\"4.0\" fill=\"#A5142D\"/><text x=\"247.2\" y=\"145.8\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#A5142D\" text-anchor=\"start\" font-weight=\"bold\">z₁</text><circle cx=\"148.0\" cy=\"55.7\" r=\"4.0\" fill=\"#A5142D\"/><text x=\"156.0\" y=\"47.7\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#A5142D\" text-anchor=\"start\" font-weight=\"bold\">z₂</text><rect x=\"224.0\" y=\"34.0\" width=\"148.0\" height=\"62.0\" fill=\"#FFFFFF\" stroke=\"#D1D5DB\" stroke-width=\"1.1\" rx=\"4\"/><text x=\"298.0\" y=\"54.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1565C0\" text-anchor=\"middle\" font-weight=\"bold\">z² + az + 12 = 0</text><text x=\"298.0\" y=\"72.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#4B5563\" text-anchor=\"middle\">△O z₁ z₂ equilateral</text><text x=\"298.0\" y=\"88.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#A5142D\" text-anchor=\"middle\" font-weight=\"bold\">Find |a|</text></svg>"
+          },
           "solution": {
             "given_data": null,
             "formula": null,
@@ -888,7 +892,8 @@
               6.0,
               6.0
             ]
-          }
+          },
+          "diagram_missing": false
         },
         {
           "q_no": 82,
@@ -942,7 +947,11 @@
           "passage_text": null,
           "statement": "The number of solutions of the equation $|\\cot x| = \\cot x + \\frac{1}{\\sin x}$ in the interval $[0, 2\\pi]$ is \\rule{1.2cm}{0.4pt}.",
           "options": null,
-          "diagram": null,
+          "diagram": {
+            "format": "svg",
+            "caption": "Quadrant sign map of cot x over [0, 2π] for solving |cot x| = cot x + 1/sin x",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 235\" width=\"400\" height=\"235\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#1F2937\"/></marker><marker id=\"arr-b\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#1565C0\"/></marker><marker id=\"arr-r\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#A5142D\"/></marker><marker id=\"arr-t\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#0F766E\"/></marker><marker id=\"arr-m\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#4B5563\"/></marker><marker id=\"arr-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#1F2937\"/></marker><marker id=\"arr-b-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#1565C0\"/></marker><marker id=\"arr-r-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#A5142D\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"400\" height=\"235\" fill=\"#FAF7F2\"/><path d=\"M136,122 L136,48 A74,74 0 0,0 62,122 Z\" fill=\"#FEE2E2\" stroke=\"none\" stroke-width=\"1.8\"/><path d=\"M136,122 L210,122 A74,74 0 0,1 136,196 Z\" fill=\"#FEE2E2\" stroke=\"none\" stroke-width=\"1.8\"/><circle cx=\"136.0\" cy=\"122.0\" r=\"74.0\" fill=\"none\" stroke=\"#1F2937\" stroke-width=\"1.8\"/><line x1=\"38.0\" y1=\"122.0\" x2=\"234.0\" y2=\"122.0\" stroke=\"#1F2937\" stroke-width=\"1.5\" marker-end=\"url(#arr)\"/><line x1=\"136.0\" y1=\"220.0\" x2=\"136.0\" y2=\"24.0\" stroke=\"#1F2937\" stroke-width=\"1.5\" marker-end=\"url(#arr)\"/><text x=\"242.0\" y=\"126.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1F2937\" text-anchor=\"start\" font-weight=\"bold\">x</text><text x=\"136.0\" y=\"16.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1F2937\" text-anchor=\"middle\" font-weight=\"bold\">y</text><text x=\"170.0\" y=\"92.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1565C0\" text-anchor=\"middle\" font-weight=\"bold\">Q I</text><text x=\"170.0\" y=\"106.0\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#4B5563\" text-anchor=\"middle\">cot ≥ 0</text><text x=\"102.0\" y=\"92.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#A5142D\" text-anchor=\"middle\" font-weight=\"bold\">Q II</text><text x=\"102.0\" y=\"106.0\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#A5142D\" text-anchor=\"middle\">cot &lt; 0</text><text x=\"102.0\" y=\"148.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1565C0\" text-anchor=\"middle\" font-weight=\"bold\">Q III</text><text x=\"102.0\" y=\"162.0\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#4B5563\" text-anchor=\"middle\">cot ≥ 0</text><text x=\"170.0\" y=\"148.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#A5142D\" text-anchor=\"middle\" font-weight=\"bold\">Q IV</text><text x=\"170.0\" y=\"162.0\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#A5142D\" text-anchor=\"middle\">cot &lt; 0</text><rect x=\"244.0\" y=\"46.0\" width=\"142.0\" height=\"138.0\" fill=\"#FFFFFF\" stroke=\"#D1D5DB\" stroke-width=\"1.2\" rx=\"4\"/><text x=\"315.0\" y=\"68.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1565C0\" text-anchor=\"middle\" font-weight=\"bold\">|cot x| = cot x + 1/sin x</text><text x=\"315.0\" y=\"92.0\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#4B5563\" text-anchor=\"middle\">x ∈ [0, 2π], sin x ≠ 0</text><text x=\"315.0\" y=\"118.0\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1F2937\" text-anchor=\"middle\">If cot x ≥ 0: 1/sin x = 0</text><text x=\"315.0\" y=\"138.0\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#A5142D\" text-anchor=\"middle\" font-weight=\"bold\">If cot x &lt; 0 (Q II, IV):</text><text x=\"315.0\" y=\"154.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#A5142D\" text-anchor=\"middle\" font-weight=\"bold\">−2cot x = 1/sin x</text><text x=\"315.0\" y=\"174.0\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#0F766E\" text-anchor=\"middle\" font-weight=\"bold\">Count solutions = ?</text></svg>"
+          },
           "solution": {
             "given_data": null,
             "formula": null,
@@ -963,7 +972,8 @@
               1.0,
               1.0
             ]
-          }
+          },
+          "diagram_missing": false
         },
         {
           "q_no": 84,
@@ -1268,7 +1278,11 @@
             "C": "$5\\%$",
             "D": "$4\\%$"
           },
-          "diagram": null,
+          "diagram": {
+            "format": "svg",
+            "caption": "Simple pendulum length and 200-oscillation timing measurements for determining percentage accuracy in g",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 225\" width=\"400\" height=\"225\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#1F2937\"/></marker><marker id=\"arr-b\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#1565C0\"/></marker><marker id=\"arr-r\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#A5142D\"/></marker><marker id=\"arr-t\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#0F766E\"/></marker><marker id=\"arr-m\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#4B5563\"/></marker><marker id=\"arr-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#1F2937\"/></marker><marker id=\"arr-b-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#1565C0\"/></marker><marker id=\"arr-r-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#A5142D\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"400\" height=\"225\" fill=\"#FAF7F2\"/><line x1=\"64.0\" y1=\"34.0\" x2=\"166.0\" y2=\"34.0\" stroke=\"#1F2937\" stroke-width=\"2.6\"/><line x1=\"115.0\" y1=\"34.0\" x2=\"115.0\" y2=\"168.0\" stroke=\"#6B7280\" stroke-width=\"1.1\" stroke-dasharray=\"4,3\"/><line x1=\"115.0\" y1=\"34.0\" x2=\"152.0\" y2=\"158.0\" stroke=\"#1F2937\" stroke-width=\"1.8\"/><circle cx=\"152.0\" cy=\"158.0\" r=\"10\" fill=\"#E0F2FE\" stroke=\"#1565C0\" stroke-width=\"2.0\"/><text x=\"115.0\" y=\"192.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1565C0\" text-anchor=\"middle\" font-weight=\"bold\">l = 10 cm ± 1 mm</text><circle cx=\"292.0\" cy=\"92.0\" r=\"42.0\" fill=\"#FFFFFF\" stroke=\"#1F2937\" stroke-width=\"2.0\"/><rect x=\"284.0\" y=\"42.0\" width=\"16.0\" height=\"8.0\" fill=\"#4B5563\" stroke=\"#1F2937\" stroke-width=\"1.4\"/><line x1=\"292.0\" y1=\"92.0\" x2=\"292.0\" y2=\"62.0\" stroke=\"#A5142D\" stroke-width=\"2.0\"/><line x1=\"292.0\" y1=\"92.0\" x2=\"314.0\" y2=\"92.0\" stroke=\"#1F2937\" stroke-width=\"1.6\"/><circle cx=\"292.0\" cy=\"92.0\" r=\"3.0\" fill=\"#1F2937\"/><text x=\"292.0\" y=\"154.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1F2937\" text-anchor=\"middle\" font-weight=\"bold\">200 oscillations:</text><text x=\"292.0\" y=\"170.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#A5142D\" text-anchor=\"middle\" font-weight=\"bold\">t = 100 s ± 1 s</text><text x=\"292.0\" y=\"194.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0F766E\" text-anchor=\"middle\" font-weight=\"bold\">T = 2π√(l/g)  →  % error in g = ?</text></svg>"
+          },
           "solution": {
             "given_data": [
               "$l = 10\\text{ cm} = 100\\text{ mm}$, $\\Delta l = 1\\text{ mm}$, $t = 100\\text{ s}$ for $200$ oscillations, $\\Delta t = 1\\text{ s}$."
@@ -1287,7 +1301,8 @@
             ],
             "value": "$3\\%$",
             "numeric_range": null
-          }
+          },
+          "diagram_missing": false
         },
         {
           "q_no": 2,
@@ -1868,7 +1883,11 @@
             "C": "$1178 \\times 10^{-12}\\text{ m}$",
             "D": "$5890 \\times 10^{-7}\\text{ m}$"
           },
-          "diagram": null,
+          "diagram": {
+            "format": "svg",
+            "caption": "Young's double-slit setup (d = 0.5 mm, D = 0.5 m, λ = 5890 Å) showing spacing between 1st and 3rd bright fringes",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 230\" width=\"400\" height=\"230\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#1F2937\"/></marker><marker id=\"arr-b\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#1565C0\"/></marker><marker id=\"arr-r\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#A5142D\"/></marker><marker id=\"arr-t\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#0F766E\"/></marker><marker id=\"arr-m\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#4B5563\"/></marker><marker id=\"arr-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#1F2937\"/></marker><marker id=\"arr-b-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#1565C0\"/></marker><marker id=\"arr-r-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#A5142D\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"400\" height=\"230\" fill=\"#FAF7F2\"/><line x1=\"74.0\" y1=\"34.0\" x2=\"74.0\" y2=\"96.0\" stroke=\"#1F2937\" stroke-width=\"3.0\"/><line x1=\"74.0\" y1=\"106.0\" x2=\"74.0\" y2=\"134.0\" stroke=\"#1F2937\" stroke-width=\"3.0\"/><line x1=\"74.0\" y1=\"144.0\" x2=\"74.0\" y2=\"204.0\" stroke=\"#1F2937\" stroke-width=\"3.0\"/><line x1=\"48.0\" y1=\"101.0\" x2=\"48.0\" y2=\"139.0\" stroke=\"#1565C0\" stroke-width=\"1.3\" marker-end=\"url(#arr-b)\" marker-start=\"url(#arr-b-rev)\"/><text x=\"40.0\" y=\"124.0\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1565C0\" text-anchor=\"end\" font-weight=\"bold\">d=0.5 mm</text><text x=\"42.0\" y=\"54.0\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#A5142D\" text-anchor=\"middle\" font-weight=\"bold\">λ = 5890 Å</text><line x1=\"74.0\" y1=\"120.0\" x2=\"294.0\" y2=\"120.0\" stroke=\"#6B7280\" stroke-width=\"1.1\" stroke-dasharray=\"4,3\"/><line x1=\"294.0\" y1=\"24.0\" x2=\"294.0\" y2=\"206.0\" stroke=\"#1F2937\" stroke-width=\"2.4\"/><text x=\"294.0\" y=\"16.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1F2937\" text-anchor=\"middle\" font-weight=\"bold\">Screen</text><line x1=\"76.0\" y1=\"196.0\" x2=\"292.0\" y2=\"196.0\" stroke=\"#0F766E\" stroke-width=\"1.4\" marker-end=\"url(#arr)\" marker-start=\"url(#arr-rev)\"/><text x=\"184.0\" y=\"214.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0F766E\" text-anchor=\"middle\" font-weight=\"bold\">D = 0.5 m</text><circle cx=\"294.0\" cy=\"120.0\" r=\"3.5\" fill=\"#1F2937\"/><text x=\"306.0\" y=\"124.0\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#4B5563\" text-anchor=\"start\">O (n=0)</text><circle cx=\"294.0\" cy=\"96.0\" r=\"3.8\" fill=\"#1565C0\"/><text x=\"306.0\" y=\"100.0\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1565C0\" text-anchor=\"start\" font-weight=\"bold\">1st bright</text><circle cx=\"294.0\" cy=\"72.0\" r=\"3.0\" fill=\"#6B7280\"/><text x=\"306.0\" y=\"76.0\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#4B5563\" text-anchor=\"start\">2nd</text><circle cx=\"294.0\" cy=\"48.0\" r=\"3.8\" fill=\"#1565C0\"/><text x=\"306.0\" y=\"52.0\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#1565C0\" text-anchor=\"start\" font-weight=\"bold\">3rd bright</text><line x1=\"274.0\" y1=\"50.0\" x2=\"274.0\" y2=\"94.0\" stroke=\"#A5142D\" stroke-width=\"1.7\" marker-end=\"url(#arr-r)\" marker-start=\"url(#arr-r-rev)\"/><text x=\"264.0\" y=\"76.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#A5142D\" text-anchor=\"end\" font-weight=\"bold\">Δy = ?</text></svg>"
+          },
           "solution": {
             "given_data": [
               "$d = 0.5\\text{ mm} = 0.5 \\times 10^{-3}\\text{ m}$, $D = 0.5\\text{ m}$, $\\lambda = 5890\\text{ \\AA} = 5890 \\times 10^{-10}\\text{ m}$."
@@ -1886,7 +1905,8 @@
             ],
             "value": "$1178 \\times 10^{-6}\\text{ m}$",
             "numeric_range": null
-          }
+          },
+          "diagram_missing": false
         },
         {
           "q_no": 16,
@@ -2147,7 +2167,11 @@
           "passage_text": null,
           "statement": "A bullet of mass $0.1\\text{ kg}$ is fired on a wooden block to pierce through it, but it stops after moving a distance of $50\\text{ cm}$ into it. If the velocity of the bullet before hitting the wood is $10\\text{ m s}^{-1}$ and it slows down with uniform deceleration, then the magnitude of effective retarding force on the bullet is $x\\text{ N}$. The value of $x$ to the nearest integer is \\rule{1.2cm}{0.4pt}.",
           "options": null,
-          "diagram": null,
+          "diagram": {
+            "format": "svg",
+            "caption": "Bullet (0.1 kg, 10 m/s) penetrating 50 cm into a wooden block under uniform retarding force F",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 220\" width=\"400\" height=\"220\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#1F2937\"/></marker><marker id=\"arr-b\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#1565C0\"/></marker><marker id=\"arr-r\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#A5142D\"/></marker><marker id=\"arr-t\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#0F766E\"/></marker><marker id=\"arr-m\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#4B5563\"/></marker><marker id=\"arr-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#1F2937\"/></marker><marker id=\"arr-b-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#1565C0\"/></marker><marker id=\"arr-r-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#A5142D\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"400\" height=\"220\" fill=\"#FAF7F2\"/><rect x=\"164.0\" y=\"48.0\" width=\"194.0\" height=\"114.0\" fill=\"#FEF3C7\" stroke=\"#B45309\" stroke-width=\"2.0\" rx=\"4\"/><text x=\"312.0\" y=\"72.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#B45309\" text-anchor=\"middle\" font-weight=\"bold\">Wood block</text><path d=\"M42,96 L78,96 Q94,104 78,112 L42,112 Z\" fill=\"#E0F2FE\" stroke=\"#1565C0\" stroke-width=\"1.8\"/><line x1=\"96.0\" y1=\"104.0\" x2=\"146.0\" y2=\"104.0\" stroke=\"#1565C0\" stroke-width=\"2.0\" marker-end=\"url(#arr-b)\"/><text x=\"92.0\" y=\"82.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1565C0\" text-anchor=\"middle\" font-weight=\"bold\">m = 0.1 kg</text><text x=\"92.0\" y=\"130.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1565C0\" text-anchor=\"middle\" font-weight=\"bold\">u = 10 m/s</text><line x1=\"164.0\" y1=\"104.0\" x2=\"278.0\" y2=\"104.0\" stroke=\"#6B7280\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><path d=\"M258,96 L284,96 Q296,104 284,112 L258,112 Z\" fill=\"#FEE2E2\" stroke=\"#A5142D\" stroke-width=\"1.6\"/><text x=\"278.0\" y=\"132.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#A5142D\" text-anchor=\"middle\" font-weight=\"bold\">v = 0</text><line x1=\"252.0\" y1=\"84.0\" x2=\"206.0\" y2=\"84.0\" stroke=\"#A5142D\" stroke-width=\"2.0\" marker-end=\"url(#arr-r)\"/><text x=\"229.0\" y=\"74.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#A5142D\" text-anchor=\"middle\" font-weight=\"bold\">F = ?</text><line x1=\"166.0\" y1=\"180.0\" x2=\"276.0\" y2=\"180.0\" stroke=\"#0F766E\" stroke-width=\"1.5\" marker-end=\"url(#arr)\" marker-start=\"url(#arr-rev)\"/><text x=\"221.0\" y=\"198.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0F766E\" text-anchor=\"middle\" font-weight=\"bold\">s = 50 cm</text></svg>"
+          },
           "solution": {
             "given_data": [
               "$m = 0.1\\text{ kg}$, $u = 10\\text{ m s}^{-1}$, $v = 0$, $s = 50\\text{ cm} = 0.5\\text{ m}$."
@@ -2166,7 +2190,8 @@
               10.0,
               10.0
             ]
-          }
+          },
+          "diagram_missing": false
         },
         {
           "q_no": 23,
@@ -2819,7 +2844,11 @@
             "C": "$M_4 A$",
             "D": "$M A_3$"
           },
-          "diagram": null,
+          "diagram": {
+            "format": "svg",
+            "caption": "Hexagonal close-packed (hcp) lattice of element A with element M occupying 2/3 of tetrahedral voids",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 235\" width=\"400\" height=\"235\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#1F2937\"/></marker><marker id=\"arr-b\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#1565C0\"/></marker><marker id=\"arr-r\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#A5142D\"/></marker><marker id=\"arr-t\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#0F766E\"/></marker><marker id=\"arr-m\" markerWidth=\"8\" markerHeight=\"7\" refX=\"7\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L8,3.5 L0,7 z\" fill=\"#4B5563\"/></marker><marker id=\"arr-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#1F2937\"/></marker><marker id=\"arr-b-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#1565C0\"/></marker><marker id=\"arr-r-rev\" markerWidth=\"8\" markerHeight=\"7\" refX=\"1\" refY=\"3.5\" orient=\"auto\"><path d=\"M8,0 L0,3.5 L8,7 z\" fill=\"#A5142D\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"400\" height=\"235\" fill=\"#FAF7F2\"/><polygon points=\"194.0,176.0 161.0,193.3 95.0,193.3 62.0,176.0 95.0,158.7 161.0,158.7\" fill=\"#E0F2FE\" stroke=\"#1565C0\" stroke-width=\"1.5\"/><polygon points=\"194.0,52.0 161.0,69.3 95.0,69.3 62.0,52.0 95.0,34.7 161.0,34.7\" fill=\"none\" stroke=\"#1565C0\" stroke-width=\"1.6\"/><line x1=\"194.0\" y1=\"52.0\" x2=\"194.0\" y2=\"176.0\" stroke=\"#1565C0\" stroke-width=\"1.3\"/><line x1=\"161.0\" y1=\"69.3\" x2=\"161.0\" y2=\"193.3\" stroke=\"#1565C0\" stroke-width=\"1.3\"/><line x1=\"95.0\" y1=\"69.3\" x2=\"95.0\" y2=\"193.3\" stroke=\"#1565C0\" stroke-width=\"1.3\"/><line x1=\"62.0\" y1=\"52.0\" x2=\"62.0\" y2=\"176.0\" stroke=\"#1565C0\" stroke-width=\"1.3\"/><line x1=\"95.0\" y1=\"34.7\" x2=\"95.0\" y2=\"158.7\" stroke=\"#1565C0\" stroke-width=\"1.3\" stroke-dasharray=\"3,3\"/><line x1=\"161.0\" y1=\"34.7\" x2=\"161.0\" y2=\"158.7\" stroke=\"#1565C0\" stroke-width=\"1.3\" stroke-dasharray=\"3,3\"/><circle cx=\"194.0\" cy=\"52.0\" r=\"4.5\" fill=\"#1565C0\"/><circle cx=\"161.0\" cy=\"69.3\" r=\"4.5\" fill=\"#1565C0\"/><circle cx=\"95.0\" cy=\"69.3\" r=\"4.5\" fill=\"#1565C0\"/><circle cx=\"62.0\" cy=\"52.0\" r=\"4.5\" fill=\"#1565C0\"/><circle cx=\"95.0\" cy=\"34.7\" r=\"4.5\" fill=\"#1565C0\"/><circle cx=\"161.0\" cy=\"34.7\" r=\"4.5\" fill=\"#1565C0\"/><circle cx=\"194.0\" cy=\"176.0\" r=\"4.5\" fill=\"#1565C0\"/><circle cx=\"161.0\" cy=\"193.3\" r=\"4.5\" fill=\"#1565C0\"/><circle cx=\"95.0\" cy=\"193.3\" r=\"4.5\" fill=\"#1565C0\"/><circle cx=\"62.0\" cy=\"176.0\" r=\"4.5\" fill=\"#1565C0\"/><circle cx=\"95.0\" cy=\"158.7\" r=\"4.5\" fill=\"#1565C0\"/><circle cx=\"161.0\" cy=\"158.7\" r=\"4.5\" fill=\"#1565C0\"/><circle cx=\"128.0\" cy=\"52.0\" r=\"4.5\" fill=\"#1565C0\"/><circle cx=\"128.0\" cy=\"176.0\" r=\"4.5\" fill=\"#1565C0\"/><circle cx=\"102.0\" cy=\"114.0\" r=\"4.5\" fill=\"#0F766E\"/><circle cx=\"154.0\" cy=\"114.0\" r=\"4.5\" fill=\"#0F766E\"/><circle cx=\"128.0\" cy=\"126.0\" r=\"4.5\" fill=\"#0F766E\"/><circle cx=\"128.0\" cy=\"92.0\" r=\"5.2\" fill=\"#A5142D\"/><text x=\"128.0\" y=\"212.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1565C0\" text-anchor=\"middle\" font-weight=\"bold\">hcp lattice (ABAB)</text><rect x=\"224.0\" y=\"42.0\" width=\"160.0\" height=\"146.0\" fill=\"#FFFFFF\" stroke=\"#D1D5DB\" stroke-width=\"1.2\" rx=\"4\"/><circle cx=\"242.0\" cy=\"66.0\" r=\"5.0\" fill=\"#1565C0\"/><text x=\"254.0\" y=\"70.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#1565C0\" text-anchor=\"start\" font-weight=\"bold\">A: hcp lattice (N)</text><circle cx=\"242.0\" cy=\"98.0\" r=\"5.0\" fill=\"#A5142D\"/><text x=\"254.0\" y=\"102.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#A5142D\" text-anchor=\"start\" font-weight=\"bold\">M: 2/3 of T-voids</text><text x=\"304.0\" y=\"134.0\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#4B5563\" text-anchor=\"middle\">T-voids in hcp = 2N</text><text x=\"304.0\" y=\"166.0\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1F2937\" text-anchor=\"middle\" font-weight=\"bold\">Formula M_x A_y = ?</text></svg>"
+          },
           "solution": {
             "given_data": [
               "Element $A$ forms hcp lattice; element $M$ occupies $\\frac{2}{3}$ of tetrahedral voids."
@@ -2838,7 +2867,8 @@
             ],
             "value": "$M_4 A_3$",
             "numeric_range": null
-          }
+          },
+          "diagram_missing": false
         },
         {
           "q_no": 39,
