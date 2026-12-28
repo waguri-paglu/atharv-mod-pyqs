@@ -1,6 +1,6 @@
 {
   "schema_version": "3.1",
-  "total_papers": 217,
+  "total_papers": 218,
   "papers": [
     {
       "paper_id": "JA-2026-P1",
@@ -603,6 +603,20 @@
       "in_syllabus_mains_count": 75,
       "in_syllabus_adv_count": 72,
       "sha256": "a00e0020bd49a98fd614c8f4f4ac56fa7d8a23e9cfbd328173b7da132f3c421e"
+    },
+    {
+      "paper_id": "JM-2026-APR05-S1",
+      "file_path": "papers/jee_main/2026/JM-2026-APR05-S1.json",
+      "exam_type": "jee_main",
+      "year": 2026,
+      "session_or_paper": "5 Apr Shift 1",
+      "exam_date": "2026-04-05",
+      "title": "JEE Main 2026 (5 Apr Shift 1)",
+      "duration_minutes": 180,
+      "total_questions": 75,
+      "in_syllabus_mains_count": 75,
+      "in_syllabus_adv_count": 74,
+      "sha256": "e40a21e575879e0f7e65f5470f4ad4b9adae5a745d74d36741e466ed738f56a9"
     },
     {
       "paper_id": "JM-2026-APR08-S2",
